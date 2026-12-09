@@ -1,3 +1,5 @@
+> **Este laboratório evoluiu para a Clara:** [github.com/jhonnalves/clara-agente-whatsapp](https://github.com/jhonnalves/clara-agente-whatsapp)
+
 # Lab Automação IA
 
 Laboratório de automação para construir uma base reutilizável de atendimento automatizado por WhatsApp, usando n8n, Evolution API e modelos de IA. O projeto roda localmente em Docker e está em desenvolvimento: a recepção das mensagens já funciona, e a resposta pelo agente de IA ainda não.
